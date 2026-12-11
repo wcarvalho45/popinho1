@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Blu, mascote do Popinho">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#49c5ff"/>
+      <stop offset="100%" stop-color="#0878e8"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <ellipse cx="150" cy="263" rx="91" ry="13" fill="#0754b5" opacity=".14" filter="url(#shadow)"/>
+  <path d="M82 55 Q82 34 105 34 H195 Q218 34 218 57 V193 Q218 216 195 216 H105 Q82 216 82 193 Z" fill="url(#body)" stroke="#0754b5" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M85 70 Q95 45 123 44" fill="none" stroke="url(#gloss)" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="112" cy="177" rx="17" ry="10" fill="#ff9bb5" opacity=".85"/>
+  <ellipse cx="188" cy="177" rx="17" ry="10" fill="#ff9bb5" opacity=".85"/>
+  <ellipse cx="119" cy="120" rx="12" ry="17" fill="#20203b"/>
+  <ellipse cx="181" cy="120" rx="12" ry="17" fill="#20203b"/>
+  <circle cx="123" cy="114" r="5" fill="#fff"/>
+  <circle cx="185" cy="114" r="5" fill="#fff"/>
+  <path d="M132 152 Q150 177 168 152 Q169 182 150 184 Q131 182 132 152" fill="#641c45" stroke="#7b244d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M139 158 Q150 152 161 158" fill="none" stroke="#ff8da7" stroke-width="5" stroke-linecap="round"/>
+</svg>
