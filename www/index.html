@@ -88,8 +88,9 @@ function svg(k){
   ];
 
   return '<img class="mascote" src="assets/' +
-    personagens[k] + '" alt="" aria-hidden="true">';
-}
+  personagens[k] + '" alt="' +
+  (personagens[k] || 'ÍNDICE INVÁLIDO: ' + k) +
+  '" aria-hidden="true">';
 
 var g=[],cells=[],board=document.getElementById('board');
 var sc=0,lv=1,moves=0,combo=0,t=0,run=false,best=0,last=0,sp=0,wait=false;
